@@ -56,10 +56,16 @@ resetButton.addEventListener("click", function () {
 });
 
 
-const skills = ["HTML", "CSS", "JavaScript"];
+const skills = [
+    { name: "HTML", level: "Beginner" },
+    { name: "CSS", level: "Beginner" },
+    { name: "JavaScript", level: "Learning" },
+    { name: "React", level: "Not started" }
+];
 
-
-skills.push("React");
+console.log(skills[0]);
+console.log(skills[0].name);
+console.log(skills[2].level);
 
 
 const reasons = ["Learn MERN", "To get an IJP", "Have a better career growth"];
@@ -80,5 +86,44 @@ function renderList(items, listElement) {
     }
 }
 
-renderList(skills, skillsList);
+function renderSkills(skillItems, listElement) {
+    for (const skill of skillItems) {
+        const li = document.createElement("li");
+        li.textContent = `${skill.name}: ${skill.level}`;
+        listElement.appendChild(li);
+    }
+}
+renderSkills(skills, skillsList);
 renderList(reasons, reasonsList);
+
+const student = {
+    name: "Uttam",
+    hoursPerWeek: 10,
+    weeks: 28,
+    isLearning: true
+};
+console.log(student);
+console.log(student.name);
+console.log(student.hoursPerWeek);
+
+student.hoursPerWeek = 12;   
+student.city = "Bangalore";       
+
+console.log(student);
+console.log(student.age);
+
+console.log(makeMessage(student.name, student.hoursPerWeek, student.weeks));
+
+const myGoal ={
+    role: "Product Engineer",
+    targetMonth: "Jul 2027",
+    hasPortfolio: false
+};
+
+
+console.log (`My goal is to become a ${myGoal.role} by ${myGoal.targetMonth}`);
+
+if (myGoal.hasPortfolio === false) {
+    console.log(`Next step: Build portfolio projects`);
+}
+
