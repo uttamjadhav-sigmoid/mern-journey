@@ -44,7 +44,7 @@ calculationButton.addEventListener("click", function () {
     }
 
     console.log(userName, hours, weeks);
-    
+
     result.textContent = makeMessage(userName, hours, weeks);
 });
 
@@ -54,3 +54,31 @@ resetButton.addEventListener("click", function () {
     hoursInput.value = "";
     weeksInput.value = "";
 });
+
+
+const skills = ["HTML", "CSS", "JavaScript"];
+
+
+skills.push("React");
+
+
+const reasons = ["Learn MERN", "To get an IJP", "Have a better career growth"];
+
+reasons.push("Leave HRBP role");
+
+const skillsList = document.querySelector("#skillsList");
+
+const reasonsList = document.querySelector("#reasonsList");
+
+
+
+function renderList(items, listElement) {
+    for (const item of items) {
+        const li = document.createElement("li");
+        li.textContent = item;
+        listElement.appendChild(li);
+    }
+}
+
+renderList(skills, skillsList);
+renderList(reasons, reasonsList);
