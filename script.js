@@ -29,3 +29,20 @@ const total = calculateHours(hoursPerWeek, totalWeeks);
 
 console.log(makeMessage("Uttam", 12, 28));
 console.log(makeMessage("Priya", 10, 15));
+
+const calculationButton = document.querySelector("#calcBtn");
+const resetButton = document.querySelector("#resetBtn");
+const result = document.querySelector("#result");
+
+console.log(calculationButton);
+console.log(resetButton);
+console.log(result);
+
+calculationButton.addEventListener("click", function () {
+    console.log("Button clicked!");
+    result.textContent = makeMessage("Uttam", 10, 28);
+});
+
+resetButton.addEventListener("click", function () {
+  result.textContent = "Click the button to see your total.";
+});
