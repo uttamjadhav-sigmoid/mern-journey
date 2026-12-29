@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background-color: white;
+      padding: 24px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+    }
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>JavaScript Quiz</h1>
+    <p id="progress"></p>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <p id="feedback"></p>
+    <button id="nextBtn" disabled>Next question</button>
+    <button id="restartBtn" style="display: none;">Play again</button>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
