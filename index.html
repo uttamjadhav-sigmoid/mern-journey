@@ -1,121 +1,151 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>About Me</title>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <style>
-  body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f9;
-    max-width: 900px;
-    margin: 40px auto;
-  }
 
-  h1 {
-    color: blue ;
-  }
-h2{
-    color: rgb(141, 32, 74) ;
-}
-  img {
-    border-radius: 50%;
-  }
- .card {
+<head>
+  <title>About Me</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      max-width: 900px;
+      margin: 40px auto;
+    }
+
+    h1 {
+      color: blue;
+    }
+
+    h2 {
+      color: rgb(141, 32, 74);
+    }
+
+    img {
+      border-radius: 50%;
+    }
+
+    .card {
       background-color: white;
-  padding: 20px;
-  border: 1px solid #ddd;
-  border-radius: 12px;
-  /* margin-top: 30px;*/
-  flex: 1;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      /* margin-top: 30px;*/
+      flex: 1;
 
- } 
- .card2 {
+    }
+
+    .card2 {
       background-color: white;
-  padding: 20px;
-  border: 1px solid #a51919;
-  border-radius: 12px;
- /* margin-top: 30px;*/
-  flex: 1;
- } 
+      padding: 20px;
+      border: 1px solid #a51919;
+      border-radius: 12px;
+      /* margin-top: 30px;*/
+      flex: 1;
+    }
 
- .cards {
-  display: flex;
-    margin-top: 24px;
-    gap: 24px;
- }
+    .cards {
+      display: flex;
+      margin-top: 24px;
+      gap: 24px;
+    }
 
-  .intro {
-  display: flex;
-  align-items: center; 
-  /* flex-direction: column;
+    .intro {
+      display: flex;
+      align-items: center;
+      /* flex-direction: column;
   justify-content: center;*/
-  gap: 24px;
-}
+      gap: 24px;
+    }
 
-.intro img {
-  width: 150px;
-  height: 150px;
-}
+    .intro img {
+      width: 150px;
+      height: 150px;
+    }
 
-@media (max-width: 600px) {
-  .cards {
-    flex-direction: column;
-  }
+    @media (max-width: 600px) {
+      .cards {
+        flex-direction: column;
+      }
 
-  .intro{ 
-    flex-direction: column;
-    text-align: center;
-  }
+      .intro {
+        flex-direction: column;
+        text-align: center;
+      }
 
-  body {
-  padding: 0 16px;
-}
-}
+      body {
+        padding: 0 16px;
+      }
+    }
 
- 
-</style>
-    </head>
-    <body>
-      
-      <div class="intro">
-         <img src="https://picsum.photos/300" alt="A random photo">
-        <div>
-               <h1>Hello, My name is Uttam Jadhav </h1>  
-               <p> I'm Learning the MERN stack.</p>    
-        </div>
-      </div>
- 
- <div class="card">
-        <h2>Study calculator</h2>
-        <button id="calcBtn">Calculate my hours</button>
-        <button id="resetBtn">Reset</button>
-        <p id="result">Click the button to see your total.</p>
-      </div>
+    label {
+      display: block;
+      margin-top: 12px;
+    }
+
+    input {
+      display: block;
+      padding: 8px;
+      margin-top: 4px;
+    }
+
+    button{
+      margin-top: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="intro">
+    <img src="https://picsum.photos/300" alt="A random photo">
+    <div>
+      <h1>Hello, My name is Uttam Jadhav </h1>
+      <p> I'm Learning the MERN stack.</p>
+    </div>
+  </div>
 
 
- <div class="cards">
+
+  <div class="card">
+    <h2>Study calculator</h2>
+    <label for="nameInput">Your name</label>
+    <input id="nameInput" type="text" placeholder="e.g. Uttam">
+
+    <label for="hoursInput">Hours per week</label>
+    <input id="hoursInput" type="number" placeholder="e.g. 10">
+
+    <label for="weeksInput">Number of weeks</label>
+    <input id="weeksInput" type="number" placeholder="e.g. 28">
+
+    <button id="calcBtn">Calculate my hours</button>
+    <button id="resetBtn">Reset</button>
+    <p id="result">Click the button to see your total.</p>
+  </div>
+
+  <div class="cards">
     <div class="card">
-       <h2>   Why I'm learning to code</h2>
-           <ol>
-               <li> To get a developer Job</li>
-               <li>To build my own apps</Li> 
-           </ol>
-     </div>
+      <h2> Why I'm learning to code</h2>
+      <ol>
+        <li> To get a developer Job</li>
+        <li>To build my own apps</Li>
+      </ol>
+    </div>
 
-     <div class="card2">
-        <h2>   Skills I'm learning</h2>
-           <ol>
-               <li> html</li>
-               <li>CSS</Li> 
-              <li>JS</li>
-           </ol>
-       </div> 
-</div>
+    <div class="card2">
+      <h2> Skills I'm learning</h2>
+      <ol>
+        <li> html</li>
+        <li>CSS</Li>
+        <li>JS</li>
+      </ol>
+    </div>
+  </div>
 
 
- <p><a href="https://github.com/uttamjadhav-sigmoid">Visit GitHub</a></p>
+  <p><a href="https://github.com/uttamjadhav-sigmoid">Visit GitHub</a></p>
 
- <script src="script.js"></script>
+  <script src="script.js"></script>
 
-    </body>
+</body>
+
 </html>
